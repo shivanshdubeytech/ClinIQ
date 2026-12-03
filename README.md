@@ -5,7 +5,7 @@
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3110/)
 
 > Evidence-grounded medical Q&A with deterministic lab report analysis.  
-> [Live demo →](https://cliniq-live.loca.lt) | [Demo Video (Unlisted) →](https://youtu.be/demo-placeholder)
+> [Live demo →](https://cliniq-1-db7.onrender.com) | [Demo Video (Unlisted) →](https://youtu.be/demo-placeholder)
 
 ![demo screenshot](docs/screenshots/landing.png)
 
