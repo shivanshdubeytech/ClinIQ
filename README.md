@@ -5,9 +5,7 @@
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3110/)
 
 > Evidence-grounded medical Q&A with deterministic lab report analysis.  
-> [Live demo →](https://cliniq-1-dbd7.onrender.com) | [Demo Video (Unlisted) →](https://youtu.be/demo-placeholder)
-
-![demo screenshot](docs/screenshots/landing.png)
+> [Live demo →](https://cliniq-1-dbd7.onrender.com)
 
 ## What it does
 - **Grounded Medical Q&A:** Answers patient questions strictly using a curated, peer-reviewed medical knowledge base stored in ChromaDB vector embeddings.
